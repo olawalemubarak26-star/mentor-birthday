@@ -1,0 +1,74 @@
+/* General settings for the whole page */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Arial', sans-serif;
+    scroll-behavior: smooth; /* This makes the transition look like a slide */
+    overflow: hidden; /* Stops manual scrolling */
+}
+
+/* Each "Page" style */
+.page {
+    height: 100vh; /* Takes up 100% of the screen height */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* Background colors for different layers */
+#page1 { background-color: #ffe0e9; } /* Light pink */
+#page2 { background-color: #e0f4ff; } /* Light blue */
+#page3 { background-color: #fdfd96; } /* Light yellow */
+
+/* Content box styling */
+.content {
+    padding: 20px;
+}
+
+h1 {
+    font-size: 3rem;
+    color: #333;
+}
+
+p {
+    font-size: 1.2rem;
+    color: #555;
+}
+
+/* The Button style */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 30px;
+    background-color: #ff4d6d;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
+.btn:hover {
+    transform: scale(1.1); /* Makes the button pop when you hover */
+}
+
+/* Photo styling */
+.mentor-img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%; /* Makes the image a circle */
+    border: 5px solid white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    margin-bottom: 20px;
+    object-fit: cover;
+}
+
+.btn-small {
+    color: #888;
+    text-decoration: none;
+    font-size: 0.9rem;
+    display: block;
+    margin-top: 20px;
+}
